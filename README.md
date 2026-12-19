@@ -10,7 +10,7 @@ Fabric 0.20.1 modpack for Minecraft 26.3: performance (Sodium, Lithium), shaders
 
 `nebo-ylea/` holds the settings only. Game files and mod files are not in this repo (Minecraft and several mods don't allow re-uploading); everything downloads from Modrinth.
 
-## Mods (27)
+## Mods (30)
 - [zoomify-2.17.2+mc26.3-universal.jar](https://modrinth.com/project/zoomify)
 - [xaerominimap-fabric-26.3-26.6.3.jar](https://modrinth.com/project/xaeros-minimap)
 - [xaeroworldmap-fabric-26.3-1.47.3.jar](https://modrinth.com/project/xaeros-world-map)
@@ -39,6 +39,9 @@ Fabric 0.20.1 modpack for Minecraft 26.3: performance (Sodium, Lithium), shaders
 - [entity_model_features-3.3.16-26.3-fabric.jar](https://modrinth.com/project/entity-model-features)
 - [entity_texture_features-7.2.10-26.3-fabric.jar](https://modrinth.com/project/entitytexturefeatures)
 
+- [firstperson-fabric-2.8.0-mc26.3.jar](https://modrinth.com/project/first-person-model)
+- [betteranimationscollection-v26.3.0-mc26.3.x+fabric.jar](https://modrinth.com/project/better-animations-collection)
+- [punchy-3.2c-fabric-26.3.jar](https://modrinth.com/project/punchy-fpa)
 
 ## Resource packs (7)
 - [Better-Leaves-9.6.zip](https://modrinth.com/project/better-leaves)
