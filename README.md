@@ -6,9 +6,11 @@ Fabric 0.20.1 modpack for Minecraft 26.3: performance (Sodium, Lithium), shaders
 
 **Modrinth App:** download `Lazare-26.3-Pack.mrpack` and open it (or drag it into the app). The app downloads every mod, resource pack and shader itself.
 
-**TLauncher:** create a Fabric 26.3 version, then put the mods, resource packs and shaders from the lists below into that version's `mods`, `resourcepacks` and `shaderpacks` folders. Copy the files from `nebo-ylea/` (config, options, Xaero settings) into the same version folder.
+**TLauncher:** create a Fabric 26.3 version, then put the mods, resource packs and shaders from the lists below into that version's `mods`, `resourcepacks` and `shaderpacks` folders. Copy the files from `nebo ylea/` (config, options, Xaero settings) into the same version folder.
 
-`nebo-ylea/` holds the settings only. Game files and mod files are not in this repo (Minecraft and several mods don't allow re-uploading); everything downloads from Modrinth.
+`nebo ylea/` holds the settings only. Game files and mod files are not in this repo (Minecraft and several mods don't allow re-uploading); everything downloads from Modrinth.
+
+**TLauncher note:** the `nebo ylea` folder here has settings only (no game file or mods), so TLauncher won't list it by itself. To play on TLauncher, get the full folder from Lazare directly, or use the `.mrpack` in the Modrinth App.
 
 ## Mods (30)
 - [zoomify-2.17.2+mc26.3-universal.jar](https://modrinth.com/project/zoomify)
