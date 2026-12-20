@@ -6,11 +6,38 @@ Fabric 0.20.1 modpack for Minecraft 26.3: performance (Sodium, Lithium), shaders
 
 **Modrinth App:** download `Lazare-26.3-Pack.mrpack` and open it (or drag it into the app). The app downloads every mod, resource pack and shader itself.
 
-**TLauncher:** create a Fabric 26.3 version, then put the mods, resource packs and shaders from the lists below into that version's `mods`, `resourcepacks` and `shaderpacks` folders. Copy the files from `nebo ylea/` (config, options, Xaero settings) into the same version folder.
+**TLauncher:** see the TLauncher section below.
 
-`nebo ylea/` holds the settings only. Game files and mod files are not in this repo (Minecraft and several mods don't allow re-uploading); everything downloads from Modrinth.
 
-**TLauncher note:** the `nebo ylea` folder here has settings only (no game file or mods), so TLauncher won't list it by itself. To play on TLauncher, get the full folder from Lazare directly, or use the `.mrpack` in the Modrinth App.
+
+## TLauncher
+
+The `nebo ylea` folder includes the settings plus every mod, resource pack and shader whose license allows re-uploading (24 files). The others (and the game itself) can't be re-uploaded, so download them from Modrinth (pick the **26.3 / Fabric** version) and drop them into the matching folder:
+
+**Into `nebo ylea/mods`:**
+- [xaeros-minimap](https://modrinth.com/project/xaeros-minimap) → `xaerominimap-fabric-26.3-26.6.3.jar`
+- [xaeros-world-map](https://modrinth.com/project/xaeros-world-map) → `xaeroworldmap-fabric-26.3-1.47.3.jar`
+- [sodium](https://modrinth.com/project/sodium) → `sodium-fabric-0.9.4+mc26.3.jar`
+- [3dskinlayers](https://modrinth.com/project/3dskinlayers) → `skinlayers3d-fabric-1.12.0-mc26.3.jar`
+- [wavey-capes](https://modrinth.com/project/wavey-capes) → `waveycapes-fabric-1.11.3-mc26.3.jar`
+- [not-enough-animations](https://modrinth.com/project/not-enough-animations) → `notenoughanimations-fabric-1.12.8-mc26.3.jar`
+- [better-combat](https://modrinth.com/project/better-combat) → `bettercombat-fabric-3.2.2+26.3.jar`
+- [punchy-fpa](https://modrinth.com/project/punchy-fpa) → `punchy-3.2c-fabric-26.3.jar`
+
+**Into `nebo ylea/resourcepacks`:**
+- [fresh-animations](https://modrinth.com/project/fresh-animations) → `FreshAnimations_v1.11.2_26.1+.zip`
+- [fa-player-extension](https://modrinth.com/project/fa-player-extension) → `FA+Player-v1.1.zip`
+- [dramatic-skys](https://modrinth.com/project/dramatic-skys) → `Dramatic Skys Demo 1.5.3.36.6.zip`
+- [low-on-fire](https://modrinth.com/project/low-on-fire) → `LowOnFire v26.2.zip`
+- [fancy-crops](https://modrinth.com/project/fancy-crops) → `Fancy Crops v1.4.zip`
+
+**Into `nebo ylea/shaderpacks`:**
+- [complementary-reimagined](https://modrinth.com/project/complementary-reimagined) → `ComplementaryReimagined_r5.10.1.zip`
+- [complementary-unbound](https://modrinth.com/project/complementary-unbound) → `ComplementaryUnbound_r5.10.1.zip`
+- [bsl-shaders](https://modrinth.com/project/bsl-shaders) → `BSL_v10.1.9.zip`
+- [photon-shader](https://modrinth.com/project/photon-shader) → `photon_v1.4.zip`
+
+Then in TLauncher, install **Fabric 26.3**, open its folder in `.minecraft/versions`, and copy everything from this `nebo ylea` folder into it (mods, resourcepacks, shaderpacks, config, options.txt).
 
 ## Mods (30)
 - [zoomify-2.17.2+mc26.3-universal.jar](https://modrinth.com/project/zoomify)
